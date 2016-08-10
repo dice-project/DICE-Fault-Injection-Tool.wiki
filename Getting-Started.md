@@ -17,7 +17,7 @@ Run JMeter plan
 Each command is part of the the CommandLineParameters found below:
 
 
-$ -f,--file <arg> Load from properties file.
+> -f,--file <arg> Load from properties file.
 > -h,--help Shows help.
 > -m,--stressmem <memorytesterloops,memeorytotal,host,vmpassword,sshkeypath> Stress VM Memory.
 > -r,--randomVM <cloudusername, cloudpassword, cloudUUID,cloudapiurl> Shutdown random VM within FCO.
