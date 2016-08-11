@@ -1,5 +1,5 @@
 Machine running FTI:
-* Java
+* Java 1.8
 
 VM with generated Fault:
 Supported OS:
