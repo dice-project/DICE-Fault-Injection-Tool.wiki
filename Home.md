@@ -17,5 +17,6 @@ project results.
 
 ![European Union](https://github.com/dice-project/DICE-Deployment-Service/raw/master/doc/images/EUFlag.png)
 
+
 [DICE]: http://www.dice-h2020.eu/
 [Horizon 2020]: http://ec.europa.eu/programmes/horizon2020/
