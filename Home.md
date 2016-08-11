@@ -9,7 +9,7 @@ A modular design which allows the addition of tools/faults as the user requires.
  
 The following figure illustrates the DICE FTI:
 
-![](https://github.com/dice-project/DICE-Fault-Injection-Tool/blob/master/Fault%20Injection%20Tool%20Diagram.png)
+![](https://github.com/dice-project/DICE-Fault-Injection-Tool/blob/master/Fault%20Injection%20Tool%20Diagram%20V2.png)
 The work is a part of the [DICE]
 project results. 
 
