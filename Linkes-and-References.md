@@ -1,1 +1,1 @@
-Deliverable D5.6 will be released with an initial tools version update. This will provide the motivation for the tools and further details. 
+[Deliverable D5.6](http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/08/D5.6_Cloud-testbed-setup.pdf) has been released with an initial tools version update. This provides the motivation for the tools and further details. 
