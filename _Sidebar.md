@@ -1,0 +1,6 @@
+* [Home](https://github.com/dice-project/DICE-Fault-Injection-Tool/wiki)
+* [Prerequisites](https://github.com/dice-project/DICE-Fault-Injection-Tool/wiki/Prerequisites)
+* [Installation](https://github.com/dice-project/DICE-Fault-Injection-Tool/wiki/Installation)
+* [Getting Started](https://github.com/dice-project/DICE-Fault-Injection-Tool/wiki/Getting-Started)
+* [Links and References](https://github.com/dice-project/DICE-Fault-Injection-Tool/wiki/Links-And-References)
+* [Changelog](https://github.com/dice-project/DICE-Fault-Injection-Tool/wiki/Changelog)
